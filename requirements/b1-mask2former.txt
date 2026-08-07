@@ -3,4 +3,5 @@
 transformers==4.26.1
 tokenizers==0.13.3
 huggingface_hub==0.12.1
-
+# Mask2Former Hungarian matching calls scipy.optimize.linear_sum_assignment.
+scipy>=1.10,<2
