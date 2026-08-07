@@ -16,8 +16,8 @@ venv/
 .idea/
 
 # Datasets - NEVER commit medical data
-data/
-datasets/
+/data/
+/datasets/
 
 # Model artifacts
 checkpoints/
