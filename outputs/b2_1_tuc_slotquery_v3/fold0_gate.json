@@ -1,0 +1,9 @@
+{
+  "status": "pass",
+  "epochs_completed": 39,
+  "best_supported_selection_score": 0.51731553429022,
+  "distinct_sampling_fingerprints_first8": 8,
+  "all_losses_finite": true,
+  "threshold": 0.4,
+  "note": "This is a pipeline sanity gate, not a claim of clinical performance."
+}

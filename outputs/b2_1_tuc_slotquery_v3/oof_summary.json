@@ -1,0 +1,1998 @@
+{
+  "protocol": "TUC_B2.1_oracle_slotquery_v3_five_fold_oof",
+  "nodule_count": 192,
+  "fold_count": 5,
+  "primary_selection_score": 0.5278762346686356,
+  "primary_selection_score_bootstrap_95ci": [
+    0.49048750670258673,
+    0.5650031473589391
+  ],
+  "successful_bootstrap_replicates": 2000,
+  "metrics": {
+    "slots": {
+      "composition": {
+        "accuracy": 0.8125,
+        "balanced_accuracy_present_classes": 0.44536177043916975,
+        "macro_f1_present_classes": 0.45315904139433555,
+        "balanced_accuracy_supported_classes": 0.6680426556587546,
+        "macro_f1_supported_classes": 0.6797385620915033,
+        "supported_class_indices": [
+          1,
+          2
+        ],
+        "support": [
+          1,
+          38,
+          153
+        ],
+        "recall": [
+          0.0,
+          0.42105263157894735,
+          0.9150326797385621
+        ],
+        "f1": [
+          0.0,
+          0.47058823529411764,
+          0.8888888888888888
+        ],
+        "confusion": [
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            16,
+            22
+          ],
+          [
+            0,
+            13,
+            140
+          ]
+        ]
+      },
+      "echogenicity": {
+        "accuracy": 0.6510416666666666,
+        "balanced_accuracy_present_classes": 0.337430426716141,
+        "macro_f1_present_classes": 0.33076923076923076,
+        "balanced_accuracy_supported_classes": 0.4499072356215213,
+        "macro_f1_supported_classes": 0.441025641025641,
+        "supported_class_indices": [
+          1,
+          2,
+          3
+        ],
+        "support": [
+          1,
+          98,
+          88,
+          5
+        ],
+        "recall": [
+          0.0,
+          0.6224489795918368,
+          0.7272727272727273,
+          0.0
+        ],
+        "f1": [
+          0.0,
+          0.6666666666666666,
+          0.6564102564102564,
+          0.0
+        ],
+        "confusion": [
+          [
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            61,
+            37,
+            0
+          ],
+          [
+            0,
+            24,
+            64,
+            0
+          ],
+          [
+            0,
+            0,
+            5,
+            0
+          ]
+        ]
+      },
+      "shape": {
+        "accuracy": 0.921875,
+        "balanced_accuracy_present_classes": 0.7263993316624895,
+        "macro_f1_present_classes": 0.7642243143675809,
+        "balanced_accuracy_supported_classes": 0.7263993316624895,
+        "macro_f1_supported_classes": 0.7642243143675809,
+        "supported_class_indices": [
+          0,
+          1
+        ],
+        "support": [
+          171,
+          21
+        ],
+        "recall": [
+          0.9766081871345029,
+          0.47619047619047616
+        ],
+        "f1": [
+          0.9570200573065902,
+          0.5714285714285714
+        ],
+        "confusion": [
+          [
+            167,
+            4
+          ],
+          [
+            11,
+            10
+          ]
+        ]
+      },
+      "margin": {
+        "accuracy": 0.796875,
+        "balanced_accuracy_present_classes": 0.45652173913043476,
+        "macro_f1_present_classes": 0.4383727990285367,
+        "balanced_accuracy_supported_classes": 0.45652173913043476,
+        "macro_f1_supported_classes": 0.4383727990285367,
+        "supported_class_indices": [
+          0,
+          1,
+          2
+        ],
+        "support": [
+          161,
+          26,
+          5
+        ],
+        "recall": [
+          0.8695652173913043,
+          0.5,
+          0.0
+        ],
+        "f1": [
+          0.8888888888888888,
+          0.4262295081967213,
+          0.0
+        ],
+        "confusion": [
+          [
+            140,
+            19,
+            2
+          ],
+          [
+            12,
+            13,
+            1
+          ],
+          [
+            2,
+            3,
+            0
+          ]
+        ]
+      },
+      "echogenic_foci": {
+        "accuracy": 0.5520833333333334,
+        "balanced_accuracy_present_classes": 0.266035428887498,
+        "macro_f1_present_classes": 0.257588625592417,
+        "balanced_accuracy_supported_classes": 0.3325442861093725,
+        "macro_f1_supported_classes": 0.3219857819905213,
+        "supported_class_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "support": [
+          103,
+          23,
+          7,
+          58,
+          1
+        ],
+        "recall": [
+          0.7087378640776699,
+          0.08695652173913043,
+          0.0,
+          0.5344827586206896,
+          0.0
+        ],
+        "f1": [
+          0.6919431279620853,
+          0.1,
+          0.0,
+          0.496,
+          0.0
+        ],
+        "confusion": [
+          [
+            73,
+            8,
+            0,
+            22,
+            0
+          ],
+          [
+            13,
+            2,
+            0,
+            8,
+            0
+          ],
+          [
+            1,
+            1,
+            0,
+            5,
+            0
+          ],
+          [
+            21,
+            6,
+            0,
+            31,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0
+          ]
+        ]
+      }
+    },
+    "mean_balanced_accuracy_supported_classes": 0.5266830496365145,
+    "mean_macro_f1_supported_classes": 0.5290694197007567,
+    "mean_balanced_accuracy_present_classes": 0.44634973936714656,
+    "mean_macro_f1_present_classes": 0.44882280223042015
+  },
+  "supported_class_protocol": {
+    "composition": [
+      1,
+      2
+    ],
+    "echogenicity": [
+      1,
+      2,
+      3
+    ],
+    "shape": [
+      0,
+      1
+    ],
+    "margin": [
+      0,
+      1,
+      2
+    ],
+    "echogenic_foci": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  "limitations": [
+    "Patient identifiers are absent, so patient-grouped splitting cannot be verified.",
+    "Singleton descriptor classes are retained in outputs but excluded from primary metrics.",
+    "TUC is a feasibility/Oracle benchmark, not sufficient sole evidence for deployment."
+  ],
+  "fold_metrics": [
+    {
+      "slots": {
+        "composition": {
+          "accuracy": 0.8421052631578947,
+          "balanced_accuracy_present_classes": 0.7625,
+          "macro_f1_present_classes": 0.7625,
+          "balanced_accuracy_supported_classes": 0.7625,
+          "macro_f1_supported_classes": 0.7625,
+          "supported_class_indices": [
+            1,
+            2
+          ],
+          "support": [
+            0,
+            8,
+            30
+          ],
+          "recall": [
+            null,
+            0.625,
+            0.9
+          ],
+          "f1": [
+            null,
+            0.625,
+            0.9
+          ],
+          "confusion": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              5,
+              3
+            ],
+            [
+              0,
+              3,
+              27
+            ]
+          ]
+        },
+        "echogenicity": {
+          "accuracy": 0.6052631578947368,
+          "balanced_accuracy_present_classes": 0.4215686274509804,
+          "macro_f1_present_classes": 0.40746054519368724,
+          "balanced_accuracy_supported_classes": 0.4215686274509804,
+          "macro_f1_supported_classes": 0.40746054519368724,
+          "supported_class_indices": [
+            1,
+            2,
+            3
+          ],
+          "support": [
+            0,
+            20,
+            17,
+            1
+          ],
+          "recall": [
+            null,
+            0.5,
+            0.7647058823529411,
+            0.0
+          ],
+          "f1": [
+            null,
+            0.5882352941176471,
+            0.6341463414634146,
+            0.0
+          ],
+          "confusion": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              10,
+              10,
+              0
+            ],
+            [
+              0,
+              4,
+              13,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0
+            ]
+          ]
+        },
+        "shape": {
+          "accuracy": 0.8947368421052632,
+          "balanced_accuracy_present_classes": 0.6102941176470589,
+          "macro_f1_present_classes": 0.638095238095238,
+          "balanced_accuracy_supported_classes": 0.6102941176470589,
+          "macro_f1_supported_classes": 0.638095238095238,
+          "supported_class_indices": [
+            0,
+            1
+          ],
+          "support": [
+            34,
+            4
+          ],
+          "recall": [
+            0.9705882352941176,
+            0.25
+          ],
+          "f1": [
+            0.9428571428571428,
+            0.3333333333333333
+          ],
+          "confusion": [
+            [
+              33,
+              1
+            ],
+            [
+              3,
+              1
+            ]
+          ]
+        },
+        "margin": {
+          "accuracy": 0.7894736842105263,
+          "balanced_accuracy_present_classes": 0.5375,
+          "macro_f1_present_classes": 0.4604519774011299,
+          "balanced_accuracy_supported_classes": 0.5375,
+          "macro_f1_supported_classes": 0.4604519774011299,
+          "supported_class_indices": [
+            0,
+            1,
+            2
+          ],
+          "support": [
+            32,
+            5,
+            1
+          ],
+          "recall": [
+            0.8125,
+            0.8,
+            0.0
+          ],
+          "f1": [
+            0.8813559322033898,
+            0.5,
+            0.0
+          ],
+          "confusion": [
+            [
+              26,
+              6,
+              0
+            ],
+            [
+              1,
+              4,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ]
+          ]
+        },
+        "echogenic_foci": {
+          "accuracy": 0.5,
+          "balanced_accuracy_present_classes": 0.29886363636363633,
+          "macro_f1_present_classes": 0.27392120075046905,
+          "balanced_accuracy_supported_classes": 0.29886363636363633,
+          "macro_f1_supported_classes": 0.27392120075046905,
+          "supported_class_indices": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "support": [
+            20,
+            5,
+            2,
+            11,
+            0
+          ],
+          "recall": [
+            0.65,
+            0.0,
+            0.0,
+            0.5454545454545454,
+            null
+          ],
+          "f1": [
+            0.6341463414634146,
+            0.0,
+            0.0,
+            0.46153846153846156,
+            null
+          ],
+          "confusion": [
+            [
+              13,
+              2,
+              0,
+              5,
+              0
+            ],
+            [
+              3,
+              0,
+              0,
+              2,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              2,
+              0
+            ],
+            [
+              5,
+              0,
+              0,
+              6,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        }
+      },
+      "mean_balanced_accuracy_supported_classes": 0.5261452762923351,
+      "mean_macro_f1_supported_classes": 0.5084857922881049,
+      "mean_balanced_accuracy_present_classes": 0.5261452762923351,
+      "mean_macro_f1_present_classes": 0.5084857922881049,
+      "derived_rule_audit": {
+        "acr_level_accuracy": 0.5263157894736842,
+        "predicted_levels": [
+          5,
+          5,
+          4,
+          3,
+          3,
+          3,
+          4,
+          4,
+          5,
+          4,
+          4,
+          4,
+          2,
+          5,
+          5,
+          3,
+          4,
+          2,
+          3,
+          5,
+          5,
+          5,
+          5,
+          5,
+          3,
+          4,
+          4,
+          3,
+          5,
+          4,
+          3,
+          3,
+          4,
+          3,
+          4,
+          3,
+          5,
+          4
+        ],
+        "released_levels": [
+          5,
+          3,
+          4,
+          4,
+          4,
+          3,
+          5,
+          4,
+          4,
+          3,
+          4,
+          5,
+          4,
+          5,
+          4,
+          4,
+          5,
+          4,
+          3,
+          5,
+          5,
+          4,
+          4,
+          5,
+          3,
+          4,
+          4,
+          3,
+          5,
+          4,
+          3,
+          3,
+          4,
+          3,
+          2,
+          4,
+          2,
+          3
+        ],
+        "note": "Audit only; ACR level is not a learned head or model input."
+      }
+    },
+    {
+      "slots": {
+        "composition": {
+          "accuracy": 0.8421052631578947,
+          "balanced_accuracy_present_classes": 0.7373271889400921,
+          "macro_f1_present_classes": 0.7373271889400921,
+          "balanced_accuracy_supported_classes": 0.7373271889400921,
+          "macro_f1_supported_classes": 0.7373271889400921,
+          "supported_class_indices": [
+            1,
+            2
+          ],
+          "support": [
+            0,
+            7,
+            31
+          ],
+          "recall": [
+            null,
+            0.5714285714285714,
+            0.9032258064516129
+          ],
+          "f1": [
+            null,
+            0.5714285714285714,
+            0.9032258064516129
+          ],
+          "confusion": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              4,
+              3
+            ],
+            [
+              0,
+              3,
+              28
+            ]
+          ]
+        },
+        "echogenicity": {
+          "accuracy": 0.6842105263157895,
+          "balanced_accuracy_present_classes": 0.4668615984405458,
+          "macro_f1_present_classes": 0.4595887135341942,
+          "balanced_accuracy_supported_classes": 0.4668615984405458,
+          "macro_f1_supported_classes": 0.4595887135341942,
+          "supported_class_indices": [
+            1,
+            2,
+            3
+          ],
+          "support": [
+            0,
+            19,
+            18,
+            1
+          ],
+          "recall": [
+            null,
+            0.7894736842105263,
+            0.6111111111111112,
+            0.0
+          ],
+          "f1": [
+            null,
+            0.7317073170731707,
+            0.6470588235294118,
+            0.0
+          ],
+          "confusion": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              15,
+              4,
+              0
+            ],
+            [
+              0,
+              7,
+              11,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0
+            ]
+          ]
+        },
+        "shape": {
+          "accuracy": 0.9210526315789473,
+          "balanced_accuracy_present_classes": 0.8696969696969697,
+          "macro_f1_present_classes": 0.8405594405594405,
+          "balanced_accuracy_supported_classes": 0.8696969696969697,
+          "macro_f1_supported_classes": 0.8405594405594405,
+          "supported_class_indices": [
+            0,
+            1
+          ],
+          "support": [
+            33,
+            5
+          ],
+          "recall": [
+            0.9393939393939394,
+            0.8
+          ],
+          "f1": [
+            0.9538461538461539,
+            0.7272727272727273
+          ],
+          "confusion": [
+            [
+              31,
+              2
+            ],
+            [
+              1,
+              4
+            ]
+          ]
+        },
+        "margin": {
+          "accuracy": 0.7368421052631579,
+          "balanced_accuracy_present_classes": 0.4041666666666666,
+          "macro_f1_present_classes": 0.39999999999999997,
+          "balanced_accuracy_supported_classes": 0.4041666666666666,
+          "macro_f1_supported_classes": 0.39999999999999997,
+          "supported_class_indices": [
+            0,
+            1,
+            2
+          ],
+          "support": [
+            32,
+            5,
+            1
+          ],
+          "recall": [
+            0.8125,
+            0.4,
+            0.0
+          ],
+          "f1": [
+            0.8666666666666667,
+            0.3333333333333333,
+            0.0
+          ],
+          "confusion": [
+            [
+              26,
+              4,
+              2
+            ],
+            [
+              2,
+              2,
+              1
+            ],
+            [
+              0,
+              1,
+              0
+            ]
+          ]
+        },
+        "echogenic_foci": {
+          "accuracy": 0.5,
+          "balanced_accuracy_present_classes": 0.3252192982456141,
+          "macro_f1_present_classes": 0.32040328092959675,
+          "balanced_accuracy_supported_classes": 0.3252192982456141,
+          "macro_f1_supported_classes": 0.32040328092959675,
+          "supported_class_indices": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "support": [
+            19,
+            5,
+            2,
+            12,
+            0
+          ],
+          "recall": [
+            0.6842105263157895,
+            0.2,
+            0.0,
+            0.4166666666666667,
+            null
+          ],
+          "f1": [
+            0.6842105263157895,
+            0.14285714285714285,
+            0.0,
+            0.45454545454545453,
+            null
+          ],
+          "confusion": [
+            [
+              13,
+              4,
+              0,
+              2,
+              0
+            ],
+            [
+              3,
+              1,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              2,
+              0
+            ],
+            [
+              3,
+              4,
+              0,
+              5,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        }
+      },
+      "mean_balanced_accuracy_supported_classes": 0.5606543443979777,
+      "mean_macro_f1_supported_classes": 0.5515757247926647,
+      "mean_balanced_accuracy_present_classes": 0.5606543443979777,
+      "mean_macro_f1_present_classes": 0.5515757247926647,
+      "derived_rule_audit": {
+        "acr_level_accuracy": 0.5,
+        "predicted_levels": [
+          2,
+          3,
+          3,
+          4,
+          4,
+          5,
+          5,
+          4,
+          3,
+          5,
+          5,
+          5,
+          5,
+          2,
+          4,
+          4,
+          3,
+          4,
+          5,
+          4,
+          2,
+          5,
+          3,
+          3,
+          2,
+          2,
+          5,
+          3,
+          4,
+          5,
+          4,
+          3,
+          4,
+          4,
+          3,
+          3,
+          5,
+          4
+        ],
+        "released_levels": [
+          4,
+          4,
+          2,
+          5,
+          3,
+          4,
+          5,
+          5,
+          3,
+          4,
+          5,
+          5,
+          5,
+          3,
+          5,
+          4,
+          3,
+          3,
+          5,
+          4,
+          2,
+          4,
+          3,
+          3,
+          4,
+          4,
+          4,
+          3,
+          4,
+          5,
+          4,
+          4,
+          3,
+          4,
+          4,
+          4,
+          5,
+          4
+        ],
+        "note": "Audit only; ACR level is not a learned head or model input."
+      }
+    },
+    {
+      "slots": {
+        "composition": {
+          "accuracy": 0.7692307692307693,
+          "balanced_accuracy_present_classes": 0.35944700460829493,
+          "macro_f1_present_classes": 0.35353535353535354,
+          "balanced_accuracy_supported_classes": 0.5391705069124424,
+          "macro_f1_supported_classes": 0.5303030303030303,
+          "supported_class_indices": [
+            1,
+            2
+          ],
+          "support": [
+            1,
+            7,
+            31
+          ],
+          "recall": [
+            0.0,
+            0.14285714285714285,
+            0.9354838709677419
+          ],
+          "f1": [
+            0.0,
+            0.18181818181818182,
+            0.8787878787878788
+          ],
+          "confusion": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              6
+            ],
+            [
+              0,
+              2,
+              29
+            ]
+          ]
+        },
+        "echogenicity": {
+          "accuracy": 0.6666666666666666,
+          "balanced_accuracy_present_classes": 0.3514705882352941,
+          "macro_f1_present_classes": 0.3416493416493417,
+          "balanced_accuracy_supported_classes": 0.4686274509803921,
+          "macro_f1_supported_classes": 0.4555324555324556,
+          "supported_class_indices": [
+            1,
+            2,
+            3
+          ],
+          "support": [
+            1,
+            20,
+            17,
+            1
+          ],
+          "recall": [
+            0.0,
+            0.7,
+            0.7058823529411765,
+            0.0
+          ],
+          "f1": [
+            0.0,
+            0.717948717948718,
+            0.6486486486486487,
+            0.0
+          ],
+          "confusion": [
+            [
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              14,
+              6,
+              0
+            ],
+            [
+              0,
+              5,
+              12,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0
+            ]
+          ]
+        },
+        "shape": {
+          "accuracy": 0.9487179487179487,
+          "balanced_accuracy_present_classes": 0.75,
+          "macro_f1_present_classes": 0.8194444444444444,
+          "balanced_accuracy_supported_classes": 0.75,
+          "macro_f1_supported_classes": 0.8194444444444444,
+          "supported_class_indices": [
+            0,
+            1
+          ],
+          "support": [
+            35,
+            4
+          ],
+          "recall": [
+            1.0,
+            0.5
+          ],
+          "f1": [
+            0.9722222222222222,
+            0.6666666666666666
+          ],
+          "confusion": [
+            [
+              35,
+              0
+            ],
+            [
+              2,
+              2
+            ]
+          ]
+        },
+        "margin": {
+          "accuracy": 0.7948717948717948,
+          "balanced_accuracy_present_classes": 0.4262626262626263,
+          "macro_f1_present_classes": 0.41414141414141414,
+          "balanced_accuracy_supported_classes": 0.4262626262626263,
+          "macro_f1_supported_classes": 0.41414141414141414,
+          "supported_class_indices": [
+            0,
+            1,
+            2
+          ],
+          "support": [
+            33,
+            5,
+            1
+          ],
+          "recall": [
+            0.8787878787878788,
+            0.4,
+            0.0
+          ],
+          "f1": [
+            0.8787878787878788,
+            0.36363636363636365,
+            0.0
+          ],
+          "confusion": [
+            [
+              29,
+              4,
+              0
+            ],
+            [
+              3,
+              2,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ]
+        },
+        "echogenic_foci": {
+          "accuracy": 0.5897435897435898,
+          "balanced_accuracy_present_classes": 0.3371212121212121,
+          "macro_f1_present_classes": 0.3133116883116883,
+          "balanced_accuracy_supported_classes": 0.3371212121212121,
+          "macro_f1_supported_classes": 0.3133116883116883,
+          "supported_class_indices": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "support": [
+            22,
+            4,
+            1,
+            12,
+            0
+          ],
+          "recall": [
+            0.6818181818181818,
+            0.0,
+            0.0,
+            0.6666666666666666,
+            null
+          ],
+          "f1": [
+            0.6818181818181818,
+            0.0,
+            0.0,
+            0.5714285714285714,
+            null
+          ],
+          "confusion": [
+            [
+              15,
+              0,
+              0,
+              7,
+              0
+            ],
+            [
+              4,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              3,
+              1,
+              0,
+              8,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        }
+      },
+      "mean_balanced_accuracy_supported_classes": 0.5042363592553345,
+      "mean_macro_f1_supported_classes": 0.5065466065466065,
+      "mean_balanced_accuracy_present_classes": 0.4448602862454855,
+      "mean_macro_f1_present_classes": 0.44841644841644845,
+      "derived_rule_audit": {
+        "acr_level_accuracy": 0.48717948717948717,
+        "predicted_levels": [
+          5,
+          5,
+          4,
+          4,
+          3,
+          3,
+          5,
+          3,
+          3,
+          3,
+          3,
+          5,
+          3,
+          3,
+          2,
+          4,
+          3,
+          4,
+          4,
+          5,
+          5,
+          4,
+          5,
+          4,
+          3,
+          3,
+          5,
+          5,
+          3,
+          3,
+          3,
+          4,
+          5,
+          3,
+          5,
+          5,
+          4,
+          5,
+          3
+        ],
+        "released_levels": [
+          2,
+          5,
+          5,
+          1,
+          3,
+          5,
+          4,
+          4,
+          4,
+          3,
+          3,
+          5,
+          4,
+          4,
+          3,
+          4,
+          3,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          3,
+          5,
+          5,
+          3,
+          3,
+          3,
+          3,
+          3,
+          4,
+          3,
+          4,
+          5,
+          5,
+          3
+        ],
+        "note": "Audit only; ACR level is not a learned head or model input."
+      }
+    },
+    {
+      "slots": {
+        "composition": {
+          "accuracy": 0.7948717948717948,
+          "balanced_accuracy_present_classes": 0.685483870967742,
+          "macro_f1_present_classes": 0.685483870967742,
+          "balanced_accuracy_supported_classes": 0.685483870967742,
+          "macro_f1_supported_classes": 0.685483870967742,
+          "supported_class_indices": [
+            1,
+            2
+          ],
+          "support": [
+            0,
+            8,
+            31
+          ],
+          "recall": [
+            null,
+            0.5,
+            0.8709677419354839
+          ],
+          "f1": [
+            null,
+            0.5,
+            0.8709677419354839
+          ],
+          "confusion": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              4,
+              4
+            ],
+            [
+              0,
+              4,
+              27
+            ]
+          ]
+        },
+        "echogenicity": {
+          "accuracy": 0.717948717948718,
+          "balanced_accuracy_present_classes": 0.49259259259259264,
+          "macro_f1_present_classes": 0.4849302744039586,
+          "balanced_accuracy_supported_classes": 0.49259259259259264,
+          "macro_f1_supported_classes": 0.4849302744039586,
+          "supported_class_indices": [
+            1,
+            2,
+            3
+          ],
+          "support": [
+            0,
+            20,
+            18,
+            1
+          ],
+          "recall": [
+            null,
+            0.7,
+            0.7777777777777778,
+            0.0
+          ],
+          "f1": [
+            null,
+            0.7368421052631579,
+            0.717948717948718,
+            0.0
+          ],
+          "confusion": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              14,
+              6,
+              0
+            ],
+            [
+              0,
+              4,
+              14,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0
+            ]
+          ]
+        },
+        "shape": {
+          "accuracy": 0.8974358974358975,
+          "balanced_accuracy_present_classes": 0.6107142857142858,
+          "macro_f1_present_classes": 0.6388888888888888,
+          "balanced_accuracy_supported_classes": 0.6107142857142858,
+          "macro_f1_supported_classes": 0.6388888888888888,
+          "supported_class_indices": [
+            0,
+            1
+          ],
+          "support": [
+            35,
+            4
+          ],
+          "recall": [
+            0.9714285714285714,
+            0.25
+          ],
+          "f1": [
+            0.9444444444444444,
+            0.3333333333333333
+          ],
+          "confusion": [
+            [
+              34,
+              1
+            ],
+            [
+              3,
+              1
+            ]
+          ]
+        },
+        "margin": {
+          "accuracy": 0.8205128205128205,
+          "balanced_accuracy_present_classes": 0.43636363636363634,
+          "macro_f1_present_classes": 0.4318407960199005,
+          "balanced_accuracy_supported_classes": 0.43636363636363634,
+          "macro_f1_supported_classes": 0.4318407960199005,
+          "supported_class_indices": [
+            0,
+            1,
+            2
+          ],
+          "support": [
+            33,
+            5,
+            1
+          ],
+          "recall": [
+            0.9090909090909091,
+            0.4,
+            0.0
+          ],
+          "f1": [
+            0.8955223880597015,
+            0.4,
+            0.0
+          ],
+          "confusion": [
+            [
+              30,
+              3,
+              0
+            ],
+            [
+              3,
+              2,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ]
+        },
+        "echogenic_foci": {
+          "accuracy": 0.6410256410256411,
+          "balanced_accuracy_present_classes": 0.32142857142857145,
+          "macro_f1_present_classes": 0.3343478260869565,
+          "balanced_accuracy_supported_classes": 0.4017857142857143,
+          "macro_f1_supported_classes": 0.41793478260869565,
+          "supported_class_indices": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "support": [
+            21,
+            4,
+            1,
+            12,
+            1
+          ],
+          "recall": [
+            0.8571428571428571,
+            0.25,
+            0.0,
+            0.5,
+            0.0
+          ],
+          "f1": [
+            0.75,
+            0.4,
+            0.0,
+            0.5217391304347826,
+            0.0
+          ],
+          "confusion": [
+            [
+              18,
+              0,
+              0,
+              3,
+              0
+            ],
+            [
+              2,
+              1,
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              6,
+              0,
+              0,
+              6,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              0
+            ]
+          ]
+        }
+      },
+      "mean_balanced_accuracy_supported_classes": 0.5253880199847942,
+      "mean_macro_f1_supported_classes": 0.5318157225778372,
+      "mean_balanced_accuracy_present_classes": 0.5093165914133657,
+      "mean_macro_f1_present_classes": 0.5150983312734893,
+      "derived_rule_audit": {
+        "acr_level_accuracy": 0.5897435897435898,
+        "predicted_levels": [
+          5,
+          2,
+          5,
+          4,
+          3,
+          5,
+          5,
+          3,
+          3,
+          4,
+          3,
+          3,
+          4,
+          4,
+          5,
+          2,
+          2,
+          4,
+          5,
+          4,
+          3,
+          4,
+          5,
+          3,
+          3,
+          5,
+          5,
+          3,
+          3,
+          4,
+          3,
+          2,
+          4,
+          5,
+          4,
+          2,
+          3,
+          2,
+          4
+        ],
+        "released_levels": [
+          2,
+          5,
+          5,
+          4,
+          4,
+          4,
+          5,
+          3,
+          3,
+          4,
+          4,
+          4,
+          4,
+          4,
+          5,
+          2,
+          4,
+          4,
+          5,
+          3,
+          3,
+          3,
+          5,
+          3,
+          3,
+          5,
+          5,
+          3,
+          3,
+          4,
+          3,
+          3,
+          4,
+          4,
+          5,
+          4,
+          4,
+          3,
+          5
+        ],
+        "note": "Audit only; ACR level is not a learned head or model input."
+      }
+    },
+    {
+      "slots": {
+        "composition": {
+          "accuracy": 0.8157894736842105,
+          "balanced_accuracy_present_classes": 0.6083333333333334,
+          "macro_f1_present_classes": 0.627972027972028,
+          "balanced_accuracy_supported_classes": 0.6083333333333334,
+          "macro_f1_supported_classes": 0.627972027972028,
+          "supported_class_indices": [
+            1,
+            2
+          ],
+          "support": [
+            0,
+            8,
+            30
+          ],
+          "recall": [
+            null,
+            0.25,
+            0.9666666666666667
+          ],
+          "f1": [
+            null,
+            0.36363636363636365,
+            0.8923076923076924
+          ],
+          "confusion": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              2,
+              6
+            ],
+            [
+              0,
+              1,
+              29
+            ]
+          ]
+        },
+        "echogenicity": {
+          "accuracy": 0.5789473684210527,
+          "balanced_accuracy_present_classes": 0.3996101364522417,
+          "macro_f1_present_classes": 0.38416422287390023,
+          "balanced_accuracy_supported_classes": 0.3996101364522417,
+          "macro_f1_supported_classes": 0.38416422287390023,
+          "supported_class_indices": [
+            1,
+            2,
+            3
+          ],
+          "support": [
+            0,
+            19,
+            18,
+            1
+          ],
+          "recall": [
+            null,
+            0.42105263157894735,
+            0.7777777777777778,
+            0.0
+          ],
+          "f1": [
+            null,
+            0.5161290322580645,
+            0.6363636363636364,
+            0.0
+          ],
+          "confusion": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              8,
+              11,
+              0
+            ],
+            [
+              0,
+              4,
+              14,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0
+            ]
+          ]
+        },
+        "shape": {
+          "accuracy": 0.9473684210526315,
+          "balanced_accuracy_present_classes": 0.75,
+          "macro_f1_present_classes": 0.819047619047619,
+          "balanced_accuracy_supported_classes": 0.75,
+          "macro_f1_supported_classes": 0.819047619047619,
+          "supported_class_indices": [
+            0,
+            1
+          ],
+          "support": [
+            34,
+            4
+          ],
+          "recall": [
+            1.0,
+            0.5
+          ],
+          "f1": [
+            0.9714285714285714,
+            0.6666666666666666
+          ],
+          "confusion": [
+            [
+              34,
+              0
+            ],
+            [
+              2,
+              2
+            ]
+          ]
+        },
+        "margin": {
+          "accuracy": 0.8421052631578947,
+          "balanced_accuracy_present_classes": 0.478494623655914,
+          "macro_f1_present_classes": 0.4735449735449735,
+          "balanced_accuracy_supported_classes": 0.478494623655914,
+          "macro_f1_supported_classes": 0.4735449735449735,
+          "supported_class_indices": [
+            0,
+            1,
+            2
+          ],
+          "support": [
+            31,
+            6,
+            1
+          ],
+          "recall": [
+            0.9354838709677419,
+            0.5,
+            0.0
+          ],
+          "f1": [
+            0.9206349206349206,
+            0.5,
+            0.0
+          ],
+          "confusion": [
+            [
+              29,
+              2,
+              0
+            ],
+            [
+              3,
+              3,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ]
+          ]
+        },
+        "echogenic_foci": {
+          "accuracy": 0.5263157894736842,
+          "balanced_accuracy_present_classes": 0.303030303030303,
+          "macro_f1_present_classes": 0.29038461538461535,
+          "balanced_accuracy_supported_classes": 0.303030303030303,
+          "macro_f1_supported_classes": 0.29038461538461535,
+          "supported_class_indices": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "support": [
+            21,
+            5,
+            1,
+            11,
+            0
+          ],
+          "recall": [
+            0.6666666666666666,
+            0.0,
+            0.0,
+            0.5454545454545454,
+            null
+          ],
+          "f1": [
+            0.7,
+            0.0,
+            0.0,
+            0.46153846153846156,
+            null
+          ],
+          "confusion": [
+            [
+              14,
+              2,
+              0,
+              5,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              4,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              4,
+              1,
+              0,
+              6,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        }
+      },
+      "mean_balanced_accuracy_supported_classes": 0.5078936792943584,
+      "mean_macro_f1_supported_classes": 0.5190226917646272,
+      "mean_balanced_accuracy_present_classes": 0.5078936792943584,
+      "mean_macro_f1_present_classes": 0.5190226917646272,
+      "derived_rule_audit": {
+        "acr_level_accuracy": 0.5,
+        "predicted_levels": [
+          4,
+          3,
+          4,
+          5,
+          3,
+          5,
+          5,
+          5,
+          4,
+          5,
+          5,
+          3,
+          3,
+          3,
+          4,
+          4,
+          5,
+          4,
+          3,
+          5,
+          4,
+          5,
+          5,
+          4,
+          5,
+          4,
+          3,
+          5,
+          4,
+          4,
+          5,
+          3,
+          5,
+          5,
+          4,
+          3,
+          3,
+          3
+        ],
+        "released_levels": [
+          3,
+          3,
+          3,
+          5,
+          2,
+          4,
+          5,
+          5,
+          4,
+          5,
+          4,
+          4,
+          4,
+          4,
+          3,
+          2,
+          5,
+          4,
+          3,
+          5,
+          4,
+          4,
+          4,
+          3,
+          5,
+          4,
+          4,
+          3,
+          4,
+          4,
+          4,
+          2,
+          5,
+          5,
+          4,
+          4,
+          4,
+          3
+        ],
+        "note": "Audit only; ACR level is not a learned head or model input."
+      }
+    }
+  ]
+}

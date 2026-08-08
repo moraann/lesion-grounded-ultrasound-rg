@@ -1,0 +1,47 @@
+protocol: TUC_B2.1_oracle_slotquery_v3
+dataset:
+  nodules: 192
+  split: balanced_nodule_level_5_fold
+  patient_grouped: false
+  patient_grouping_limitation: public_metadata_has_no_patient_id
+  frames_per_cine: 16
+  train_sampling: one_random_frame_per_temporal_stratum_per_epoch
+  validation_sampling: three_deterministic_temporal_views
+  oracle_context_fraction_train: [0.15, 0.30]
+  oracle_context_fraction_validation: 0.20
+model:
+  backbone: resnet34_imagenet_frozen
+  input_channels: [grayscale_rgb_triplicate, oracle_mask]
+  absolute_geometry_input: false
+  feature_adapter_bottleneck: 128
+  temporal_width: 256
+  temporal_layers: 2
+  temporal_heads: 4
+  temporal_feedforward: 768
+  descriptor_specific_slot_queries: 5
+  dropout: 0.30
+training:
+  device_per_fold: one_gpu
+  parallel_folds: two
+  batch_size_per_gpu: 8
+  epochs_max: 50
+  minimum_epochs: 25
+  early_stopping_patience_after_minimum: 12
+  optimizer: AdamW
+  learning_rate: 0.00015
+  weight_decay: 0.05
+  label_smoothing: 0.05
+  ema_decay: 0.995
+  precision: bf16
+  grad_scaler: false
+support_policy:
+  minimum_train_class_support: 2
+  minimum_global_primary_metric_support: 5
+  singleton_classes_kept_in_output_but_masked_from_training: true
+selection:
+  primary: mean_of_supported_class_balanced_accuracy_and_macro_f1
+  final_report: five_fold_out_of_fold_with_nodule_bootstrap_95ci
+pipeline_boundary:
+  b1_checkpoint: epoch_12_best_pt_frozen
+  b1_used_in_b2_1_forward: false
+  b1_used_in_b2_2_forward: true
