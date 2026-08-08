@@ -1,0 +1,104 @@
+schema_version: tuc.source.v0.2
+source_table_rows_expected: 192
+source_table_columns_expected: 14
+join:
+  hdf5_field: annot_id
+  metadata_field: annot_id
+  canonicalization: strip_whitespace_and_terminal_underscores
+
+primary_b2_targets:
+  location:
+    source: location
+    task: multiclass
+    values: [left, right, isthmus]
+  size_x:
+    source: size_x
+    task: masked_regression
+    source_unit: undocumented_in_redivis_schema
+  size_y:
+    source: size_y
+    task: masked_regression
+    source_unit: undocumented_in_redivis_schema
+  size_z:
+    source: size_z
+    task: masked_regression
+    source_unit: undocumented_in_redivis_schema
+    observed_missing_rows: 1
+  composition_points:
+    source: ti_rads_composition
+    task: multiclass_point_code
+    observed_values: [0, 1, 2]
+    mapping:
+      0: cystic_or_almost_cystic_OR_spongiform
+      1: mixed_cystic_and_solid
+      2: solid_or_almost_completely_solid
+    loss_of_semantic_resolution: true
+  echogenicity_points:
+    source: ti_rads_echogenicity
+    task: multiclass_point_code
+    observed_values: [0, 1, 2, 3]
+    mapping:
+      0: anechoic
+      1: hyperechoic_or_isoechoic
+      2: hypoechoic
+      3: very_hypoechoic
+  shape_points:
+    source: ti_rads_shape
+    task: multiclass_point_code
+    observed_values: [0, 3]
+    mapping:
+      0: wider_than_tall
+      3: taller_than_wide
+  margin_points:
+    source: ti_rads_margin
+    task: multiclass_point_code
+    observed_values: [0, 2, 3]
+    mapping:
+      0: smooth_OR_ill_defined
+      2: lobulated_or_irregular
+      3: extrathyroidal_extension
+    loss_of_semantic_resolution: true
+  echogenic_foci_point_sum:
+    source: ti_rads_echogenicfoci
+    task: multiclass_point_sum
+    observed_values: [0, 1, 2, 3, 4]
+    mapping:
+      0: none_or_large_comet_tail
+      1: macrocalcification_only
+      2: peripheral_rim_calcification_only
+      3: ambiguous_punctate_only_OR_macro_plus_rim
+      4: macro_plus_punctate
+    multilabel_recoverable: false
+    loss_of_semantic_resolution: true
+
+derived_not_trainable:
+  acr_point_total:
+    sources:
+      - ti_rads_composition
+      - ti_rads_echogenicity
+      - ti_rads_shape
+      - ti_rads_margin
+      - ti_rads_echogenicfoci
+    method: integer_sum
+  acr_tr_level:
+    source_for_audit_only: ti_rads_level
+    method: deterministic_acr_2017_mapping_from_point_total
+    use_as_b2_loss: false
+  c_tirads_level:
+    availability: not_available_in_dataset
+    use_as_b2_loss: false
+
+excluded_from_primary_b2_inputs_and_loss:
+  age:
+    reason: demographic_shortcut_not_visual_finding
+  sex:
+    reason: demographic_shortcut_not_visual_finding
+  histopath_diagnosis:
+    reason: downstream_outcome_not_visual_finding
+  ti_rads_level:
+    reason: exactly_derived_from_released_descriptor_point_columns
+
+known_release_limitations:
+  patient_id_absent: true
+  consequence: patient_grouped_cross_validation_cannot_be_guaranteed_from_public_release
+  permitted_split_for_public_baseline: nodule_grouped_five_fold_with_explicit_limitation
