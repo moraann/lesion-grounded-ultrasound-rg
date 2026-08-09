@@ -1,0 +1,73 @@
+protocol: TUC_B2.1_oracle_roi_resnet34_fold_v2
+data:
+  frames_per_cine: 16
+  crop_size: 224
+  roi_context_fraction: 0.20
+  train_augmentation: cine_consistent_horizontal_flip_p0.5
+  frame_order: numeric_frame_num
+  temporal_sampling: uniform_without_replacement_then_masked_padding
+  split: nodule_level_balanced_five_fold
+  patient_grouped: false
+  limitation: public_metadata_has_no_patient_id
+
+model:
+  input_channels: [gray_r, gray_g, gray_b, oracle_mask]
+  roi_backbone: resnet34
+  backbone_initialization: local_imagenet_state_dict_required
+  temporal_aggregator: transformer_encoder
+  d_model: 384
+  layers: 4
+  heads: 8
+  dropout: 0.2
+  expected_total_parameters: approximately_28.6M
+  stage_1_trainable_parameters: approximately_7.3M
+  stage_2_trainable_parameters: approximately_20.4M
+
+pipeline_isolation:
+  b1_checkpoint: frozen_epoch12_sha256_ae38e954
+  b1_used_in_b2_1_forward: false
+  reason: oracle_upper_bound_must_isolate_slot_learning_from_roi_domain_shift
+  next_stage: b2_2_frozen_b1_top3_query_cache
+
+learned_visual_heads:
+  composition: [0, 1, 2]
+  echogenicity: [0, 1, 2, 3]
+  shape: [0, 3]
+  margin: [0, 2, 3]
+  echogenic_foci_point_sum: [0, 1, 2, 3, 4]
+
+source_only_not_model_targets:
+  location: reason_not_reliably_visible_in_lesion_crop
+  size_x_y_z: reason_no_pixel_spacing_and_crop_destroys_absolute_scale
+
+strictly_excluded:
+  c_tirads: unavailable_and_downstream_risk_grade
+  ti_rads_level: exactly_derived_from_visual_point_heads
+  histopath_diagnosis: downstream_outcome
+  age: demographic_shortcut
+  sex: demographic_shortcut
+
+training:
+  epochs_max: 60
+  early_stopping_patience: 12
+  batch_size_per_gpu: 8
+  optimizer: AdamW
+  head_lr: 0.0003
+  backbone_layer4_lr: 0.00003
+  backbone_schedule: freeze_all_epochs_1_to_12_then_unfreeze_layer4_only
+  freeze_batchnorm_statistics: true
+  weight_decay: 0.01
+  max_grad_norm: 1.0
+  precision: bf16
+  grad_scaler: false
+  class_weighting: inverse_sqrt_clipped
+  checkpoint_selection: mean_of_balanced_accuracy_and_macro_f1_then_val_loss_tiebreak
+
+evaluation:
+  primary:
+    - per_slot_accuracy
+    - per_slot_balanced_accuracy_present_classes
+    - per_slot_macro_f1_present_classes
+    - per_class_support_and_confusion
+  rule_audit_only:
+    - predicted_points_to_acr_level_accuracy

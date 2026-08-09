@@ -1,0 +1,39 @@
+protocol: TUC_B2.2_frozen_B1_slotquery_v1
+boundary:
+  upstream_b1: epoch_12_best_pt_sha256_ae38e954
+  b1_frozen: true
+  b1_used_in_forward: true
+  oracle_mask_model_input: false
+  gt_candidate_iou: selector_training_target_only
+  primary_validation_selector: learned_without_gt
+cache:
+  all_tuc_frames: true
+  top_k: 5
+  query_token_dim: 256
+  roi_feature_dim: 512
+  predicted_mask_crop_size: 224
+  persistent_path: outputs/b2_2_tuc_frozen_b1_slotquery_v1/cache
+model:
+  oracle_downstream_warm_start: fold_matched_b2_1_best
+  selector_inputs: [b1_query_token, b1_foreground_score, predicted_roi_feature]
+  temporal_width: 256
+  temporal_layers: 2
+  temporal_heads: 4
+  descriptor_specific_slot_queries: 5
+training:
+  one_gpu_per_fold: true
+  parallel_folds: 2
+  batch_size: 8
+  frames_per_cine: 16
+  epochs_max: 40
+  minimum_epochs: 20
+  early_stopping_patience: 10
+  selector_lr: 0.0002
+  downstream_lr: 0.00005
+  selector_loss_weight: 0.5
+  precision: bf16
+  grad_scaler: false
+evaluation:
+  primary: learned_selector
+  audits: [b1_top1, gt_best_topk]
+  final: five_fold_paired_oof_bootstrap_against_b2_1
