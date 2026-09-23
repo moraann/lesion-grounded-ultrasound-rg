@@ -1,6 +1,6 @@
 # Lesion-Grounded Ultrasound Report Generation
 
-This private research repository contains the B1 lesion-region pipeline and the B2 report-slot review workflow for thyroid ultrasound.
+This public research repository contains the B1 lesion-region pipeline and the B2 report-slot review workflow for thyroid ultrasound. Do not place case data or physician exports in Git.
 
 ## B2 Medical Review Platform V5
 

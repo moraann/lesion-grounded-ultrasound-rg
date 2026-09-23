@@ -6,7 +6,7 @@ V5 is the physician-facing review application adopted for the 50-case B2 evaluat
 
 ## What belongs in Git
 
-Commit the reusable browser source, packaging code, validation scripts, and documentation. Do not commit the physician package or any extracted review result. The package contains original ultrasound images, derived B1 ROI masks, and case-level annotations.
+This GitHub repository is public. Commit the reusable browser source, packaging code, validation scripts, and documentation. Do not commit the physician package or any extracted review result. The package contains original ultrasound images, derived B1 ROI masks, and case-level annotations.
 
 ## Review data model
 
