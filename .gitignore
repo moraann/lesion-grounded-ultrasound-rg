@@ -33,3 +33,11 @@ mlruns/
 # OS
 .DS_Store
 Thumbs.db
+
+# Medical review data and generated physician packages
+/B2_review50_doctor_*/
+/B2_V5_*.zip
+/b2_v5_test_artifacts/
+/review_platform_v5/review_data.js
+/review_platform_v5/cases/
+/review50_audit/
